@@ -1,37 +1,26 @@
-### Hello, I'm Henrique Nascimento, Software Engineer Full Stack 👋
+# Henrique Nascimento
 
-- 💻 Software Engineer Full Stack
-- 😄 Pronomes: ele/dele.
+**Tech Lead | Backend & Full-Stack Software Engineer**  
+Brazil (UTC-3) · Remote
 
-Por aqui você conseguirá ver alguns dos projetos que realizei na época do curso da Trybe e alguns projetos pessoais.
-Pelo Linkedin, você terá mais informações sobre mim. 😊👍
+Hands-on Tech Lead and Software Engineer building production web, mobile, and backend systems since 2023. Focused on backend architecture with Go, Node.js, and TypeScript, alongside full-stack development with React and Next.js.
 
-<div align="center">
-  <a href="https://github.com/HenriqueNasciment0">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=HenriqueNasciment0&show_icons=true&theme=tokyonight"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HenriqueNasciment0&layout=compact&theme=tokyonight"/>
-</div>
+## Focus Areas
 
-  
-  ### Stacks que uso no meu dia a dia de trabalho:
-<div style="display: inline_block"><br>
-  <img align="center" alt="Henrique-GO" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original-wordmark.svg">
-  <img align="center" alt="Henrique-Js" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Henrique-TypeScript" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" />
-  <img align="center" alt="Henrique-NODE" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
-  <img align="center" alt="Henrique-Nest" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original-wordmark.svg">
-  <img align="center" alt="Henrique-Next" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg">
-  <img align="center" alt="Henrique-React" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="Henrique-Sequelize" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sequelize/sequelize-original.svg" />
-  <img align="center" alt="Henrique-MySQL" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
-  <img align="center" alt="Henrique-PostegreSQL" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original-wordmark.svg" />
-  <img align="center" alt="Henrique-Docker" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original-wordmark.svg" />
-  <img align="center" alt="Henrique-Python" height="60" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
-</div>
-  
-  ### Contatos:
-  <div> 
-  <a href = "mailto:hsncorretor@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/henriquen-dev/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-    <a href="https://instagram.com/henrique.s.nasc" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a> 
-</div>
+- **Backend & Distributed Systems:** Go, Node.js, TypeScript, NestJS, Fastify, Python (FastAPI), REST APIs, RabbitMQ, Redis, PostgreSQL, MySQL, SQL Server
+- **Frontend & Mobile:** React, Next.js, React Native (Expo), Tailwind CSS
+- **Cloud, DevOps & Observability:** Docker, GitHub Actions, CI/CD, AWS, Azure, Linux, Grafana, OpenTelemetry
+- **AI-Assisted Engineering:** Automated pull request review workflows, LLM integrations, developer tooling
+
+## Recent Work Highlights
+
+- Led an incremental, zero-downtime migration of a production SMS delivery service from PHP to Go and PostgreSQL.
+- Built an AI-assisted pull request review workflow to accelerate initial review turnaround and standardize engineering checks.
+- Defined architecture and coordinated delivery of an internal financial platform built with React, FastAPI, and MySQL.
+- Re-architected an analytics and attribution platform with Next.js, Python, and PostgreSQL, resolving double counting and survivorship bias.
+- Built and operate [Draftos](https://draftos.com.br), a SaaS for document generation and electronic signatures (Node.js/Fastify, Next.js, PostgreSQL, Redis/BullMQ, Docker Swarm).
+
+## Contact
+
+- [LinkedIn](https://www.linkedin.com/in/henriquen-dev/)
+- [technasc93@gmail.com](mailto:technasc93@gmail.com)
