@@ -18,7 +18,7 @@ Hands-on Tech Lead and Software Engineer building production web, mobile, and ba
 - Built an AI-assisted pull request review workflow to accelerate initial review turnaround and standardize engineering checks.
 - Defined architecture and coordinated delivery of an internal financial platform built with React, FastAPI, and MySQL.
 - Re-architected an analytics and attribution platform with Next.js, Python, and PostgreSQL, resolving double counting and survivorship bias.
-- Built and operate [Draftos](https://draftos.com.br), a SaaS for document generation and electronic signatures (Node.js/Fastify, Next.js, PostgreSQL, Redis/BullMQ, Docker Swarm).
+- Built [Draftos](https://draftos.com.br), a SaaS for document generation and electronic signatures (Node.js/Fastify, Next.js, PostgreSQL, Redis/BullMQ, Docker Swarm).
 
 ## Contact
 
